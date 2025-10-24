@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 漫画转 ASCII - Rokid AR 眼镜版
 
-## Getting Started
+专为 Rokid AR 眼镜提词器设计的漫画转 ASCII 工具，支持一键优化和多种字符集。
 
-First, run the development server:
+## 功能特点
+
+- ⚡ **一键优化** - 自动应用 AR 眼镜最佳参数
+- 🎯 **10种字符集** - 包含 AR 专用超简化字符集
+- ✨ **对比度增强** - 5种模式适配不同漫画
+- 🔪 **边缘锐化** - 让线条更清晰
+- 🖼️ **对比预览** - 原图与结果实时对比
+- 💾 **多种导出** - TXT/HTML/分页下载/复制
+- 🔒 **隐私保护** - 所有处理都在浏览器本地完成
+
+## 快速开始
+
+### 本地运行
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# 访问 http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Vercel 部署
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. 推送到 GitHub
+2. 在 [Vercel](https://vercel.com) 导入项目
+3. 自动部署完成
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 使用方法
 
-## Learn More
+1. **上传图片** - 拖拽或点击上传漫画图片
+2. **一键优化** - 点击"⚡ 一键优化"按钮（推荐）
+3. **预览效果** - 查看对比视图或全屏视图
+4. **下载导出** - 下载 TXT 文件导入 AR 眼镜提词器
 
-To learn more about Next.js, take a look at the following resources:
+## 技术栈
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS + shadcn/ui
+- Canvas API
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 项目结构
 
-## Deploy on Vercel
+```
+img2ascii/
+├── app/              # Next.js 应用
+├── components/       # React 组件
+├── lib/              # 核心算法（图片处理、ASCII转换）
+├── hooks/            # React Hooks
+└── types/            # TypeScript 类型
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 许可证
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT License
+
+---
+
+💡 **提示**: 图片建议裁剪成竖版分格后转换，效果最佳！
